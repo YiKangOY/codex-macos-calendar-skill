@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Calendar"
+  short_description: "Manage Calendar events with verification"
+  default_prompt: "Use $macos-calendar to create, update, verify, and clean up Calendar events on macOS."
